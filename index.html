@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Javier Silvero – Portfolio de videojuegos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700;800&family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <nav>
+    <a href="#inicio">Javier Silvero</a>
+    <ul>
+      <li><a href="#zombie-attack">Zombie Attack</a></li>
+      <li><a href="#pardo">Pardo el oso</a></li>
+      <li><a href="#adventure">Adventure</a></li>
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="inicio">
+    <h1>Hola, soy Javier Silvero.</h1>
+    <p>Hago videojuegos: un shooter en 3D con Godot, un juego de adivinar números en Scratch y mapas y escenas con RPG Maker.</p>
+    <a class="btn" href="#proyectos">Ver mis proyectos</a>
+  </header>
+
+  <section id="proyectos">
+    <h2>Proyectos</h2>
+
+    <article class="proyecto">
+      <div class="miniatura"><img src="img/zombie-attack-2.jpg" alt="Escenario 3D de Zombie Attack en Godot"></div>
+      <div>
+        <h3>Zombie Attack (Godot 4)</h3>
+        <p>Shooter en primera persona con menú, enemigos que persiguen al jugador, balas, objetos de vida y munición, y puntaje.</p>
+        <div class="etiquetas">Godot 4.7, GDScript, 3D, interfaz de usuario</div>
+        <div class="enlaces"><a href="#zombie-attack">Ver el proceso</a><a href="https://drive.google.com/file/d/1SYgMZUdnNxquzBzNmLvwqyZ5_OSZ9YXo/view?usp=sharing" target="_blank" rel="noopener">Descargar el juego (.zip)</a><a href="https://drive.google.com/file/d/1v0XKqBM-lLb3FgfcnARIhIHu-Nk4fwKF/view?usp=sharing" target="_blank" rel="noopener">Descargar el juego (.rar)</a></div>
+      </div>
+    </article>
+
+    <article class="proyecto">
+      <div class="miniatura"><img src="img/pardo-4.jpg" alt="Pardo el oso en su bosque dentro de Scratch"></div>
+      <div>
+        <h3>Pardo el oso (Scratch)</h3>
+        <p>Juego de adivinar un número secreto entre 1 y 100. Pardo da pistas de mayor o menor y cuenta los intentos hasta que el jugador acierta.</p>
+        <div class="etiquetas">Scratch, variables, condicionales, números aleatorios</div>
+        <div class="enlaces">
+          <a href="https://scratch.mit.edu/projects/1369406063">Jugar en Scratch</a>
+          <a href="#pardo">Ver el diagrama</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="proyecto">
+      <div class="miniatura"><img src="img/adventure-1.jpg" alt="Mapa de la ciudad del juego adventure"></div>
+      <div>
+        <h3>Adventure (RPG Maker MV)</h3>
+        <p>RPG por turnos hecho en RPG Maker MV. Tres aventureros persiguen a un bandido que robó un objeto importante de la iglesia, y atraviesan ciudad, bosque y cueva.</p>
+        <div class="etiquetas">RPG Maker MV, diseño de mapas, tilesets</div>
+        <div class="enlaces"><a href="#adventure">Ver los mapas</a><a href="https://drive.google.com/file/d/1Zqk9351q0ci_1NL8t2hrpyZ8i2okCex_/view?usp=sharing" target="_blank" rel="noopener">Descargar el juego (Google Drive)</a></div>
+      </div>
+    </article>
+  </section>
+
+  <section id="zombie-attack">
+    <h2>Zombie Attack</h2>
+    <p class="intro">Fui armando el juego por etapas en Godot: primero el escenario, después el menú, la interfaz, el enemigo y el jugador.</p>
+    <p style="margin:-12px 0 32px"><a class="btn" style="margin:0 12px 12px 0" href="https://drive.google.com/file/d/1SYgMZUdnNxquzBzNmLvwqyZ5_OSZ9YXo/view?usp=sharing" target="_blank" rel="noopener">Descargar el juego (.zip)</a><a class="btn" style="margin:0 0 12px" href="https://drive.google.com/file/d/1v0XKqBM-lLb3FgfcnARIhIHu-Nk4fwKF/view?usp=sharing" target="_blank" rel="noopener">Descargar el juego (.rar)</a></p>
+    <figure class="video">
+      <video controls preload="metadata" poster="img/zombie-attack-portada.jpg" aria-label="Video del juego en funcionamiento">
+        <source src="video/zombie-attack.mp4" type="video/mp4">
+        Tu navegador no puede reproducir este video.
+      </video>
+      <figcaption><b>Video.</b> Zombie Attack en funcionamiento (1:03).</figcaption>
+    </figure>
+    <div class="galeria">
+      <figure><img src="img/zombie-attack-2.jpg" alt="Escenario 3D con enemigos"><figcaption><b>1. Escenario 3D.</b> Una superficie con enemigos distribuidos; ajusté posición y orientación con las herramientas de transformación.</figcaption></figure>
+      <figure><img src="img/zombie-attack-1.jpg" alt="Menú principal con JUGAR y SALIR"><figcaption><b>2. Menú principal.</b> Dos opciones, «JUGAR» y «SALIR».</figcaption></figure>
+      <figure><img src="img/zombie-attack-4.jpg" alt="Interfaz con SCORE, AMMO y barra de vida"><figcaption><b>3. Interfaz.</b> Puntaje, munición y barra de salud durante la partida.</figcaption></figure>
+      <figure><img src="img/zombie-attack-3.jpg" alt="Cápsula verde, base del enemigo"><figcaption><b>4. Enemigo.</b> Una cápsula verde con un Timer que usa para atacar.</figcaption></figure>
+      <figure class="ancha"><img src="img/zombie-attack-5.jpg" alt="Jugador con cámara, pistola y RayCast"><figcaption><b>5. Jugador.</b> Cámara en primera persona, pistola y RayCast para apuntar. Empieza con 20 de vida y 100 de munición.</figcaption></figure>
+    </div>
+    <br>
+    <h3 style="margin-bottom:10px">Cómo funciona</h3>
+    <ol class="pasos">
+      <li>Menú principal y carga de la escena <code>ground.tscn</code>.</li>
+      <li>Al disparar se crea una bala, se resta 1 de munición y se actualiza el HUD.</li>
+      <li>La bala avanza y aplica daño a lo que toca, salvo al jugador.</li>
+      <li>El enemigo persigue al jugador y lo ataca con su timer.</li>
+      <li>Cada enemigo derrotado suma 10 puntos.</li>
+      <li>Los objetos de vida y munición se recogen al tocarlos.</li>
+      <li>Si la vida del jugador llega a 0, se recarga la escena.</li>
+    </ol>
+<h3 style="margin:36px 0 10px">El código</h3>
+<p class="intro" style="margin-bottom:16px">Escribí un script para cada parte del juego. Abrí cada uno para ver cómo está hecho.</p>
+<details><summary>Objetos recogibles (vida y munición)</summary><pre><code>extends Node3D
+enum TipoDeObjeto {
+	Ammo,
+	Health
+}
+# STATS
+@export var objeto: TipoDeObjeto = TipoDeObjeto.Health
+@export var amount: int = 10
+func _ready() -&gt; void:
+	if has_node(&quot;AnimationPlayer&quot;):
+		$AnimationPlayer.play(&quot;ready&quot;)
+	if has_node(&quot;Area3D&quot;):
+		$Area3D.body_entered.connect(_on_body_entered)
+func _on_body_entered(body: Node3D) -&gt; void:
+	if body.name == &quot;jugador&quot;:
+		pickup(body)
+		queue_free()
+func pickup(body: Node3D) -&gt; void:
+	match objeto:
+		TipoDeObjeto.Health:
+			body.add_health(amount)
+		TipoDeObjeto.Ammo:
+			body.add_ammo(amount)</code></pre></details>
+<details><summary>Bala</summary><pre><code>extends Area3D
+var speed : float = 30.0
+var damage : int = 1
+var golpeado : bool = false
+func _physics_process(delta: float) -&gt; void:
+	global_position -= global_transform.basis.z * speed * delta
+func _on_body_entered(body: Node3D) -&gt; void:
+	if golpeado:
+		return
+	if body.is_in_group(&quot;player&quot;):
+		return
+	golpeado = true
+	if body.has_method(&quot;take_damage&quot;):
+		body.take_damage(damage)
+	destroy()
+func destroy() -&gt; void:
+	queue_free()
+func _on_destroy_timer_timeout() -&gt; void:
+	destroy()</code></pre></details>
+<details><summary>Enemigo</summary><pre><code>extends CharacterBody3D
+var salud = 5
+var MovVel = 3.0
+var damage = 1
+var attackRate = 1.0
+var attackDist = 2.0
+var puntosQueDa = 10
+@onready var jugador = get_node(&quot;../jugador&quot;)
+@onready var timer: Timer = get_node(&quot;Timer&quot;)
+func _ready() -&gt; void:
+	timer.wait_time = attackRate
+	timer.start()
+func _physics_process(_delta: float) -&gt; void:
+	if not is_instance_valid(jugador):
+		return
+	var dir = jugador.global_position - global_position
+	dir.y = 0
+	dir = dir.normalized()
+	var distancia = global_position.distance_to(jugador.global_position)
+	if distancia &gt; attackDist * 0.8:
+		velocity = dir * MovVel
+	else:
+		velocity = Vector3.ZERO
+	move_and_slide()
+func take_damage(cantidad):
+	salud -= cantidad
+	if salud &lt;= 0:
+		morirse()
+func morirse():
+	if is_instance_valid(jugador) and jugador.has_method(&quot;add_score&quot;):
+		jugador.add_score(puntosQueDa)
+	queue_free()
+func atacar() -&gt; void:
+	if not is_instance_valid(jugador):
+		return
+	if global_position.distance_to(jugador.global_position) &gt; attackDist:
+		return
+	if jugador.has_method(&quot;take_damage&quot;):
+		jugador.take_damage(damage)
+func _on_timer_timeout() -&gt; void:
+	atacar()</code></pre></details>
+<details><summary>Cámara (head)</summary><pre><code>extends Node3D
+@export var sens = 0.2
+func _ready() -&gt; void:
+	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
+func _input(event: InputEvent) -&gt; void:
+	if event is InputEventMouseMotion:
+		get_parent().rotate_y(deg_to_rad(-event.relative.x * sens))
+		rotate_x(deg_to_rad(-event.relative.y * sens))
+		rotation.x = clamp(rotation.x, deg_to_rad(-90), deg_to_rad(90))</code></pre></details>
+<details><summary>Jugador</summary><pre><code>extends CharacterBody3D
+var saludAhora : int = 20
+var saludMax : int = 20
+var ammo : int = 100
+var score : int = 0
+var moveSpeed : float = 5.0
+var jumpForce : float = 5.0
+var gravity : float = 12.0
+var minLookAngle : float = -10.0
+var maxLookAngle : float = 10.0
+var camaraSens : float = 10.0
+var mouseDelta : Vector2 = Vector2()
+@onready var camera : Camera3D = get_node(&quot;head/Camera3D&quot;)
+@onready var pivote : Node3D = get_node(&quot;head/Camera3D&quot;)
+var bulletscene : PackedScene = preload(&quot;res://GodotFPS-Assets/Models/Weapon/bala.tscn&quot;)
+@onready var UI : Node = get_node(&quot;../UI&quot;)
+func _ready() -&gt; void:
+	add_to_group(&quot;player&quot;)
+	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
+	await get_tree().process_frame
+	UI.actualizaBarraVida(saludAhora, saludMax)
+	UI.actualizaAmmo(ammo)
+	UI.actualizaScore(score)
+func _input(event: InputEvent) -&gt; void:
+	if event.is_action_pressed(&quot;ui_cancel&quot;):
+		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+	if event is InputEventMouseMotion:
+		mouseDelta = event.relative
+func _process(delta: float) -&gt; void:
+	camera.rotation_degrees.x -= mouseDelta.y * camaraSens * delta
+	camera.rotation_degrees.x = clamp(camera.rotation_degrees.x, minLookAngle, maxLookAngle)
+	rotation_degrees.y -= mouseDelta.x * camaraSens * delta
+	mouseDelta = Vector2()
+	if Input.is_action_just_pressed(&quot;disparar&quot;):
+		disparar()
+func disparar() -&gt; void:
+	if ammo &lt;= 0:
+		return
+	var bullet = bulletscene.instantiate()
+	get_tree().current_scene.add_child(bullet)
+	bullet.global_transform = pivote.global_transform
+	ammo -= 1
+	UI.actualizaAmmo(ammo)
+func _physics_process(delta: float) -&gt; void:
+	var dir := Vector2.ZERO
+	if Input.is_action_pressed(&quot;adelante&quot;):
+		dir.y -= 1
+	if Input.is_action_pressed(&quot;atras&quot;):
+		dir.y += 1
+	if Input.is_action_pressed(&quot;izquierda&quot;):
+		dir.x -= 1
+	if Input.is_action_pressed(&quot;derecha&quot;):
+		dir.x += 1
+	dir = dir.normalized()
+	var adelante = global_transform.basis.z
+	var derecha = global_transform.basis.x
+	var mov = adelante * dir.y + derecha * dir.x
+	velocity.x = mov.x * moveSpeed
+	velocity.z = mov.z * moveSpeed
+	if not is_on_floor():
+		velocity.y -= gravity * delta
+	if Input.is_action_just_pressed(&quot;ui_accept&quot;) and is_on_floor():
+		velocity.y = jumpForce
+	move_and_slide()
+func take_damage(cantidad: int) -&gt; void:
+	saludAhora -= cantidad
+	print(&quot;Salud: &quot;, saludAhora)
+	if saludAhora &lt;= 0:
+		morir()
+	UI.actualizaBarraVida(saludAhora, saludMax)
+func morir() -&gt; void:
+	get_tree().reload_current_scene()
+func add_score(puntos: int) -&gt; void:
+	score += puntos
+	UI.actualizaScore(score)</code></pre></details>
+<details><summary>Menú principal</summary><pre><code>extends Control
+func _on_play_pressed() -&gt; void:
+	get_tree().change_scene_to_file(&quot;res://trabajos/ground.tscn&quot;)
+func _on_salir_pressed() -&gt; void:
+	get_tree().quit()</code></pre></details>
+<details><summary>Interfaz (UI)</summary><pre><code>extends Control
+@onready var barraVida : TextureProgressBar = $barraDeVida
+@onready var municionTexto : Label = $AmmoText
+@onready var scoreTexto : Label = $Score
+func actualizaBarraVida(vidaAhora, maximaVida):
+	barraVida.max_value = maximaVida
+	barraVida.value = vidaAhora
+func actualizaAmmo(ammo):
+	municionTexto.text = &quot;Ammo: &quot; + str(ammo)
+func actualizaScore(score):
+	scoreTexto.text = &quot;Score: &quot; + str(score)</code></pre></details>
+    <div class="enlaces" style="margin-top:20px"><a href="diagrama_flujo_scripts_godot.drawio" download="diagrama_flujo_scripts_godot.drawio">Descargar el diagrama de flujo (.drawio)</a></div>
+  </section>
+
+  <section id="pardo">
+    <h2>Pardo el oso</h2>
+    <p class="intro">Al presionar la bandera verde, Pardo se presenta y piensa un número entre 1 y 100. El jugador responde con la opción «preguntar» de Scratch. Si acierta, Pardo muestra los intentos que hizo. Si no, le dice si debe probar con un número mayor o menor, suma un intento y vuelve a preguntar.</p>
+    <figure class="video">
+      <video controls preload="metadata" poster="img/pardo-portada.jpg" aria-label="Video del juego en Scratch">
+        <source src="video/pardo.mp4" type="video/mp4">
+        Tu navegador no puede reproducir este video.
+      </video>
+      <figcaption><b>Video.</b> Pardo el oso jugándose en Scratch (1:33).</figcaption>
+    </figure>
+    <div class="galeria">
+      <figure><img src="img/pardo-4.jpg" alt="Escenario con Pardo y el script de inicio"><figcaption><b>Inicio.</b> Pardo se presenta y se genera el número al azar.</figcaption></figure>
+      <figure><img src="img/pardo-3.jpg" alt="Bloques con variables e intentos"><figcaption><b>Variables.</b> Número arrojado, número actual e intentos.</figcaption></figure>
+      <figure><img src="img/pardo-1.jpg" alt="Bloques de comparación del número"><figcaption><b>Comparación.</b> Si el número es mayor o menor, Pardo da la pista.</figcaption></figure>
+      <figure><img src="img/pardo-2.jpg" alt="Pardo el oso en el escenario"><figcaption><b>Presentación.</b> Pardo explica el juego antes de empezar.</figcaption></figure>
+      <figure class="vertical"><img src="img/pardo-5.jpg" alt="Diagrama de flujo de Pardo el oso"><figcaption><b>Diagrama de flujo.</b> Todo el recorrido del juego, desde el inicio hasta el mensaje final.</figcaption></figure>
+    </div>
+    <br>
+    <div class="enlaces"><a href="https://scratch.mit.edu/projects/1369406063">Jugar en Scratch</a></div>
+  </section>
+
+  <section id="adventure">
+    <h2>Adventure</h2>
+    <p class="intro">Adventure es un RPG ambientado en un mundo de fantasía. El jugador controla a un grupo de aventureros que persigue a un bandido que le robó un objeto importante a la iglesia. Para alcanzarlo hay que explorar el mapa, descubrir su escondite y combatir contra los enemigos.</p>
+    <p style="margin:-12px 0 32px"><a class="btn" style="margin-top:0" href="https://drive.google.com/file/d/1Zqk9351q0ci_1NL8t2hrpyZ8i2okCex_/view?usp=sharing" target="_blank" rel="noopener">Descargar el juego (Google Drive)</a></p>
+    <figure class="video">
+      <video controls preload="metadata" poster="img/adventure-portada.jpg" aria-label="Video del recorrido por el juego">
+        <source src="video/adventure.mp4" type="video/mp4">
+        Tu navegador no puede reproducir este video.
+      </video>
+      <figcaption><b>Video.</b> Adventure: recorrido por el juego (8:24).</figcaption>
+    </figure>
+    <div class="galeria">
+      <figure><img src="img/adventure-1.jpg" alt="Mapa de la ciudad"><figcaption><b>Ciudad.</b> Casas, plaza, canales y un campamento.</figcaption></figure>
+      <figure><img src="img/adventure-5.jpg" alt="Interior de la iglesia"><figcaption><b>Iglesia.</b> Alfombra roja, columnas, bancos y estatuas.</figcaption></figure>
+      <figure><img src="img/adventure-3.jpg" alt="Interior de la taberna"><figcaption><b>Taberna.</b> Piso de madera, mesas y personajes.</figcaption></figure>
+      <figure><img src="img/adventure-7.jpg" alt="Camino al bosque"><figcaption><b>Camino al bosque.</b> Sendero de arena entre árboles.</figcaption></figure>
+      <figure><img src="img/adventure-4.jpg" alt="Entrada a la cueva"><figcaption><b>Entrada a la cueva.</b> Un claro del bosque con una figura oscura.</figcaption></figure>
+      <figure><img src="img/adventure-6.jpg" alt="Habitación de los tesoros"><figcaption><b>Habitación de los tesoros.</b> Cofres dorados en la sala final.</figcaption></figure>
+      <figure class="ancha"><img src="img/adventure-2.jpg" alt="Mapa Cueva de piedra en el editor"><figcaption><b>Cueva de piedra.</b> El mapa más grande (41×50), con zonas oscuras y agua.</figcaption></figure>
+    </div>
+    <div class="bloques">
+      <div>
+        <h3>Escenarios</h3>
+        <ul>
+          <li><b>Ciudad:</b> edificios, caminos, fuentes y árboles. Sirve para explorar y descansar.</li>
+          <li><b>Bosque:</b> una zona natural donde aparecen criaturas que inician combates.</li>
+          <li><b>Cueva:</b> caminos de piedra y paredes rocosas, con enemigos y objetos ocultos.</li>
+          <li><b>Habitación del tesoro:</b> cofres y objetos valiosos, a veces protegidos por enemigos.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Sistema de combate</h3>
+        <p>Los combates son por turnos, como en los RPG clásicos. En su turno, cada personaje puede <b>luchar</b> para atacar o <b>huir</b> para intentar escapar. Los enemigos aparecen frente al grupo.</p>
+        <p>Cada personaje tiene sus propias estadísticas: <b>PV</b> (puntos de vida), <b>PM</b> (puntos de magia) y <b>PT</b>.</p>
+      </div>
+      <div>
+        <h3>Personajes y enemigos</h3>
+        <p>El grupo está formado por tres aventureros: <b>Harold</b>, <b>Therese</b> y <b>Marsha</b>. Entre los enemigos hay criaturas azules en el bosque y guerreros armados con espadas en una habitación.</p>
+      </div>
+      <div>
+        <h3>Diseño de los escenarios</h3>
+        <p>Usé los recursos gráficos de RPG Maker MV: árboles, edificios, caminos de piedra, paredes, cofres y objetos decorativos. Cada lugar tiene un aspecto distinto, y el juego se ve desde arriba, como muchos RPG clásicos.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre-mi">
+    <h2>Sobre mí</h2>
+    <p>Estoy aprendiendo a hacer videojuegos. Empecé con Scratch, armé mapas en RPG Maker y ahora trabajo en 3D con Godot, organizando escenas, scripts e interfaz.</p>
+    <ul class="habilidades">
+      <li>Godot</li>
+      <li>GDScript</li>
+      <li>Scratch</li>
+      <li>RPG Maker MV</li>
+      <li>Diagramas de flujo</li>
+    </ul>
+  </section>
+
+  <footer>© 2026 Javier Silvero</footer>
+</div>
+<script src="js/script.js" defer></script>
+</body>
+</html>
